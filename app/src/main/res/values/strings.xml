@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Bankshot</string>
+    <string name="tagline">Slingshot Ricochet Arcade</string>
+
+    <!-- Navigation & Actions -->
+    <string name="action_play">Play Level %1$d</string>
+    <string name="action_daily_challenge">Daily Challenge</string>
+    <string name="action_levels">Endless Levels</string>
+    <string name="action_tutorial">How to Play</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_restart">Retry Level</string>
+    <string name="action_next_level">Next Level</string>
+    <string name="action_back_home">Back to Home</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_done">Start Playing</string>
+    <string name="action_next">Next</string>
+    <string name="action_back">Back</string>
+
+    <!-- Difficulties -->
+    <string name="difficulty_chill">Chill</string>
+    <string name="difficulty_standard">Standard</string>
+    <string name="difficulty_expert">Expert</string>
+    <string name="difficulty_chill_desc">Longer aim guide, forgiving bounce speed, extra shots</string>
+    <string name="difficulty_standard_desc">Balanced arcade physics, 1-bounce guide, crisp bank chains</string>
+    <string name="difficulty_expert_desc">Fast ricochets, short cue sight, tighter par, 1.5x score</string>
+
+    <!-- HUD & Gameplay -->
+    <string name="hud_level_label">LEVEL %1$d</string>
+    <string name="hud_daily_label">DAILY %1$s</string>
+    <string name="hud_shots">SHOTS</string>
+    <string name="hud_targets">TARGETS</string>
+    <string name="hud_score">SCORE</string>
+    <string name="hud_bank_combo">BANK x%1$d</string>
+    <string name="hud_drag_hint">Drag back to aim &amp; release to fire</string>
+    <string name="hud_exit_unlocked">Exit Portal Open!</string>
+    <string name="hud_exit_locked">Collect all targets to open Exit</string>
+    <string name="paused_title">GAME PAUSED</string>
+    <string name="result_cleared_title">BANKSHOT CLEARED!</string>
+    <string name="result_failed_title">OUT OF SHOTS</string>
+    <string name="result_target_points">Targets &amp; Banks</string>
+    <string name="result_shot_bonus">Unused Shot Bonus</string>
+    <string name="result_difficulty_bonus">Difficulty Multiplier</string>
+    <string name="result_total_score">Total Score</string>
+    <string name="result_new_best">NEW BEST!</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_audio_haptics">Audio &amp; Feedback</string>
+    <string name="settings_sound_label">Arcade Sound Effects</string>
+    <string name="settings_sound_desc">Synthesized bounce, bank combo, and portal audio</string>
+    <string name="settings_haptics_label">Haptic Feedback</string>
+    <string name="settings_haptics_desc">Tactile pulses on slingshot pull, bumper hits, and clears</string>
+    <string name="settings_default_difficulty">Default Difficulty</string>
+    <string name="settings_help_section">Tutorial &amp; Help</string>
+    <string name="settings_replay_tutorial">Replay Interactive Tutorial</string>
+    <string name="settings_privacy_section">Privacy &amp; Data</string>
+    <string name="settings_privacy_headline">Offline-Only On-Device Storage</string>
+    <string name="settings_privacy_storage_body">Bankshot runs completely offline with no accounts, no cloud sync, no ads, and no analytics or third-party tracking SDKs. It does not request internet permission and does not collect or transmit data to developer servers. Your unlocked levels, scores, stars, daily challenge completions, and preferences are stored locally on your device.</string>
+    <string name="settings_privacy_backup_note">If Android Backup is enabled in your device settings, Android may include local app data in your personal system backup. You can erase all local game progress at any time using Reset Local Progress below.</string>
+    <string name="settings_danger_zone">Local Data</string>
+    <string name="settings_local_data_desc">Your progress and settings are saved locally on this device and persist across app restarts. Resetting local progress permanently clears saved scores, stars, daily records, and unlocked levels on this device.</string>
+    <string name="settings_reset_progress">Reset Local Progress</string>
+    <string name="settings_reset_confirm_title">Reset Local Progress?</string>
+    <string name="settings_reset_confirm_body">This permanently clears your locally saved scores, stars, daily challenge completions, and unlocked levels on this device. This cannot be undone.</string>
+    <string name="settings_reset_confirm_btn">Reset</string>
+    <string name="settings_cancel">Cancel</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_home_hero">Bankshot neon arcade slingshot table illustration</string>
+    <string name="cd_pause_button">Pause game</string>
+    <string name="cd_restart_button">Restart current level</string>
+    <string name="cd_settings_button">Open settings</string>
+    <string name="cd_tutorial_button">Open interactive tutorial</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_star_earned">Earned star</string>
+    <string name="cd_star_empty">Unearned star</string>
+</resources>

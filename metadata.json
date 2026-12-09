@@ -1,0 +1,8 @@
+{
+  "name": "Bankshot",
+  "description": "A polished, physics-based arcade game featuring challenging slingshot mechanics, endless procedural levels, and offline-first progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
